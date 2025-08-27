@@ -1,0 +1,510 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    color: #0c0c0c;
+}
+
+.firstdiv {
+    display: flex;
+}
+
+.indore {
+    height: 100vh;
+    width: 250px;
+    background-color: #51b5ef;
+    color: rgb(11, 11, 160);
+}
+
+.naan {
+    margin-top: 140px;
+    margin-left: 42px;
+    transition: linear 1s;
+    transition: ease-in-out 1s;
+}
+
+.naan:hover {
+    transform: rotate(360deg);
+}
+
+.name {
+    margin-top: 20px;
+    margin-left: 21px;
+    color: rgb(12, 159, 209);
+}
+
+.name:hover {
+    color: black;
+}
+
+.hotdog {
+    height: 530px;
+    width: 260px;
+    border-radius: 40px;
+    background-color: white;
+    margin-top: 48px;
+    margin-left: -111px;
+    box-shadow: 2px 2px 10px whitesmoke;
+}
+
+.indori {
+    background-color: white;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+}
+
+.food {
+    text-align: left;
+    margin-left: 20px;
+    font-size: 3.0rem;
+    color: #272727;
+    /* font-family: Verdana, Geneva, Tahoma, sans-serif; */
+}
+
+.food1 {
+    text-align: left;
+    margin-left: 15px;
+    /* font-family: Arial, Helvetica, sans-serif; */
+}
+
+.food1::first-line {
+    color: #51b5ef;
+}
+
+.content {
+    margin-left: 70px;
+    margin-top: 100px;
+}
+
+.button1 {
+    background-color: #51b5ef;
+    text-align: center;
+    color: white;
+    height: 50px;
+    border: 1px;
+    width: 160px;
+    font-size: 15px;
+    margin-left: 20px;
+}
+
+.button2 {
+    background-color: black;
+    margin-left: 5px;
+    text-align: center;
+    color: white;
+    height: 50px;
+    width: 160px;
+    border: 1px;
+    font-size: 15px;
+}
+
+.button1:hover {
+    background-color: white;
+    color: #51b5ef;
+    border: 1px solid blue;
+}
+
+.button2:hover {
+    background-color: white;
+    color: black;
+    border: 1px solid black;
+}
+
+.good {
+    display: flex;
+    flex-direction: column;
+    font-size: 22px;
+    margin-left: 340px;
+    margin-top: 148px;
+}
+
+.read {
+    background-color: black;
+    text-align: center;
+    color: white;
+    height: 42px;
+    border: 1px;
+    width: 160px;
+    font-size: 15px;
+}
+
+.read:hover {
+    background-color: white;
+    color: black;
+    border: 1px solid black;
+}
+
+.read:hover {
+    background-color: white;
+}
+
+.seconddiv {
+    display: flex;
+}
+
+.about {
+    margin-left: 90px;
+    margin-top: 60px;
+}
+
+.lorel::first-letter {
+    color: #51b5ef;
+}
+
+.lorel::selection {
+    color: #51b5ef;
+}
+
+.menu {
+    width: 620px;
+    margin-left: 100px;
+    height: 400px;
+    transition:ease-out 1s, transform 2s;
+}
+
+.menu:hover {
+    /* width: 320px;
+    height: 200px; */
+    transform: translate(50px, 120px);
+}
+
+.thirddiv {
+    display: flex;
+    margin-top: 80px;
+}
+
+.dishes {
+    display: flex;
+    flex-wrap: wrap;
+    width: 50%;
+    gap: 20px;
+    margin-left: 90px;
+}
+
+.dish {
+    border: 9px solid lightgray;
+}
+
+.dish:hover {
+    border: 9px solid black;
+}
+
+.dis {
+    margin-top: 30px;
+    margin-left: 80px;
+    text-align: end;
+}
+
+.hrule {
+    flex-direction: row;
+    display: flex;
+    margin-left: 0px;
+}
+
+.rule {
+    background-color: #51b5ef;
+    height: 3px;
+    width: 160px;
+    margin-top: 80px;
+}
+
+.hrule1 {
+    flex-direction: row;
+    display: flex;
+    margin-left: 115px;
+}
+
+
+.indorijayaki {
+    margin-left: 60px;
+
+}
+
+.last {
+    display: flex;
+}
+
+.jayakirule {
+    background-color: #51b5ef;
+    height: 3px;
+    width: 230px;
+    margin-top: 40px;
+    margin-left: 48px;
+}
+
+.lorel1 {
+    /* font-family: Verdana, Geneva, Tahoma, sans-serif; */
+    margin-top: -30px;
+}
+
+.threeimg {
+    display: flex;
+    margin-left: -90px;
+    justify-content: center;
+}
+
+.img1 {
+    padding: 20px;
+    width: 30%;
+    /* font-family: Verdana, Geneva, Tahoma, sans-serif; */
+    margin-left: 170px;
+    text-align: center;
+}
+
+.img2 {
+    padding: 20px;
+    width: 30%;
+    /* font-family: Verdana, Geneva, Tahoma, sans-serif; */
+    text-align: center;
+    margin-left: 20px;
+}
+
+.img3 {
+    padding: 20px;
+    width: 30%;
+    margin-left: 20px;
+    text-align: center;
+}
+
+.fifthdiv {
+    background-image: url(black.jpg);
+    display: flex;
+}
+
+.man {
+    margin-top: -70px;
+    margin-left: 75px;
+}
+
+.percent {
+    /* font-family: Verdana, Geneva, Tahoma, sans-serif; */
+    color: white;
+    display: block;
+    margin-left: 210px;
+    margin-top: 130px;
+}
+
+.little {
+    font-size: 45px;
+}
+
+.touch {
+    text-align: center;
+    margin-top: -20px;
+    font-weight: 200px;
+}
+
+.form {
+    margin: 25px 130px;
+}
+
+.namee {
+    border: none;
+    border-bottom: 1px solid black;
+    margin-left: 20px;
+    width: 500px;
+    font-size: 16px;
+}
+
+.lastform {
+    display: flex;
+    margin-top: 30px;
+}
+
+.send {
+    background-color: whitesmoke;
+    color: #51b5ef;
+    border-radius: 20px;
+    height: 40px;
+    border: 2px solid #51b5ef;
+    width: 120px;
+}
+
+.send:hover {
+    border: 2px solid black;
+}
+
+.share {
+    margin-top: 30px;
+    padding: 30px;
+    margin-left: -90px;
+}
+
+.gb {
+    display: flex;
+}
+
+.cell {
+    display: flex;
+    margin-top: 10px;
+}
+
+.demo {
+    display: flex;
+    margin-top: 10px;
+}
+
+.share1 {
+    border: 1px solid black;
+    padding: 8px;
+}
+
+.share2 {
+    border: 1px solid black;
+    padding: 8px;
+}
+
+.share3 {
+    border: 1px solid black;
+    padding: 8px;
+}
+
+.london {
+    margin-left: 20px;
+    /* font-family: Verdana, Geneva, Tahoma, sans-serif; */
+}
+
+.contact {
+    margin-left: 20px;
+    /* font-family: Verdana, Geneva, Tahoma, sans-serif; */
+}
+
+.gmail {
+    margin-left: 20px;
+    /* font-family: Verdana, Geneva, Tahoma, sans-serif; */
+}
+
+.footerone {
+    background-color: rgba(0, 0, 0, 0.758);
+    display: flex;
+    height: 80px;
+}
+
+.nam {
+    background-color: rgb(0 0 0 / 0%);
+    border: none;
+    border-bottom: 1px solid white;
+    margin-left: 20px;
+    width: 800px;
+    height: 30px;
+    font-size: 16px;
+}
+
+.nam:hover {
+    border: none;
+    color: white;
+}
+
+.footermail {
+    margin-top: 30px;
+    margin-left: 30px;
+}
+
+.newsletter {
+    color: white;
+    margin-left: 70px;
+    margin-top: 10px;
+}
+
+.footertwo {
+    background-color: rgba(0, 0, 0, 0.806);
+    margin-top: -20px;
+}
+
+.jyoti {
+    color: white;
+    text-align: center;
+    margin-top: 20px;
+    padding: 20px;
+}
+
+.twit {
+    margin-left: 540px;
+    margin-top: -20px;
+}
+
+.patel {
+    color: white;
+    text-align: center;
+    margin-top: 2px;
+    padding: 20px;
+}
+
+@media (min-width:321px) and (max-width:768px) {
+    .indore {
+        height: 100vh;
+        width: 54px;
+        background-color: #51b5ef;
+        color: rgb(11, 11, 160);
+    }
+
+    .name {
+        margin-top: 16px;
+        margin-left: 6px;
+        color: rgb(12, 159, 209);
+        font-size: 14px;
+        ;
+    }
+
+    .hotdog {
+        height: 489px;
+        width: 84px;
+        border-radius: 40px;
+        background-color: white;
+        margin-top: 48px;
+        margin-left: -38px;
+        box-shadow: 2px 2px 10px whitesmoke;
+    }
+
+    .food {
+        text-align: left;
+        margin-left: -53px;
+        font-size: 1rem;
+        color: #272727;
+        /* font-family: Verdana, Geneva, Tahoma, sans-serif; */
+    }
+
+    .food1 {
+        text-align: left;
+        margin-left: -54px;
+        /* font-family: Arial, Helvetica, sans-serif; */
+    }
+
+    .button1 {
+        background-color: #51b5ef;
+        text-align: center;
+        color: white;
+        height: 28px;
+        border: 1px;
+        width: 107px;
+        font-size: 11px;
+        margin-left: -53px;
+    }
+
+    .button2 {
+        background-color: black;
+        margin-left: -52px;
+        text-align: center;
+        color: white;
+        height: 29px;
+        width: 105px;
+        border: 1px;
+        font-size: 11px;
+    }
+
+    .good {
+        display: flex;
+        flex-direction: column;
+        font-size: 15px;
+        margin-left: -7px;
+        margin-top: 148px;
+    }
+
+    .naan {
+        margin-top: 81px;
+        margin-left: 0px;
+        width: 80px;
+        height: 50px;
+    }
+}
